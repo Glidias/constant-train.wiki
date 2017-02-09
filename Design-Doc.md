@@ -6,7 +6,7 @@ Train operations:
 - Multiply a constant integer greater than 1
 - Divide by a common integer factor greater than 1 (factor will hint to player on nature of polynomial coeffecients sharing common factor) 
 - Multiply by x
-- Divide by (x) or (x+1), whichever will produce zero remainder.  (x only will hint to player that constant value of polynomial is actually zero). May consider dividing by (x+n) as well, depending on whether there is a higher common factor to use for n.
+- Divide by (x) or (x+1), whichever will produce zero remainder.  (x only will hint to player that constant value of polynomial is actually zero). May consider dividing by (x+n) as well where n is greater than 1, depending on whether there is a higher common factor to use for n.
 
 Sanity check mode: (to simulate actual cargo quantities of non-negative whole units)
 --------------
