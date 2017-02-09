@@ -1,5 +1,5 @@
 Train operations:
---------------
+-----------------
 
 - Add constant integer
 - Subtract by a constant integer (may be implicitly clamped to non-negative zero constant in Sanity Check mode)
@@ -16,5 +16,5 @@ Given variable range of x, if maxima of polynomial < 1,  player must also stop t
 Powerups/inventory:
 -----------------
 
-- Pre-stop warning system.
-- Fast-forward Speed-drive
+- Pre-stop warning system. (active for a few turns, useful for anticipating stops in difficult situations)
+- Fast-forward Speed-drive (fast-forward by a fixed amount of jumps, each jump is a set of several turns) If you missed a stop along the way, it's considered a "Crash" at that given stop, which will result in severe penalties.
