@@ -14,7 +14,7 @@ Cards are drawn each time to represent a train operation.
 If division cannot be achieved without remainder, an alternative operation must be used for the card to maintain polynomial form.
 
 
-If train operation will result in a constant, (ie. no more variables), swipe right must be done to apply brakes on the train to stop it, else, swipe left to accelerate and move on....
+If train operation will result in a constant, (ie. no more variables), station is inbound, so swipe right must be done to apply brakes on the train to stop it, else, swipe left to accelerate and move on.... If a constant station is missed, you will be penalized. If you stop too early, you will be delayed.
 
 Sanity check mode: (to simulate actual cargo quantities of non-negative whole units)
 --------------
