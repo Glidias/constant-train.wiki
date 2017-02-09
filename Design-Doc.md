@@ -9,7 +9,7 @@ Train operations:
 - Divide by (x) or another polynomial via factorisation, to produce a zero remainder.  (plain division by x will hint to player that constant component of polynomial is actually zero at the moment). 
 - Derivative
 
-If division cannot be achieved without remainder, an alternative operation must be used for the card...
+If division cannot be achieved without remainder, an alternative operation must be used for the card to maintain polynomial form.
 
 Sanity check mode: (to simulate actual cargo quantities of non-negative whole units)
 --------------
