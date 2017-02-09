@@ -16,5 +16,6 @@ Given variable range of x, if maxima of polynomial < 1,  player must also stop t
 Powerups/inventory:
 -----------------
 
-- Pre-stop warning system. (active for a few turns, useful for anticipating stops in difficult situations)
-- Fast-forward Speed-drive (fast-forward by a fixed amount of jumps, each jump is a set of several turns) If you missed a stop along the way, it's considered a "Crash" at that given stop, which will result in severe penalties.
+- (Activated/Consummable) Pre-stop warning system. (active for a few turns, useful for anticipating stops in difficult situations)
+- (Activated/Consummable) Fast-forward Speed-drive (fast-forward by a fixed amount of jumps, each jump is a set of several turns) If you missed a stop along the way, it's considered a "Crash" at that given stop, which will result in severe penalties.
+- (Passive) Line map (how many turns more to go)
