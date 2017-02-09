@@ -6,7 +6,7 @@ Train operations:
 - Multiply a constant integer greater than 1
 - Divide by integer which of of nearest common factor greater than 1 (factor will hint to player on nature of polynomial coeffecients sharing common factor) .
 - Multiply by x
-- Divide by (x) or another polynomial via factorisation, to produce a zero remainder.  (plain division by x will hint to player that constant value of polynomial is actually zero at the moment). 
+- Divide by (x) or another polynomial via factorisation, to produce a zero remainder.  (plain division by x will hint to player that constant component of polynomial is actually zero at the moment). 
 - Derivative
 
 Sanity check mode: (to simulate actual cargo quantities of non-negative whole units)
