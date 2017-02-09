@@ -22,6 +22,7 @@ Given variable range of x, if maxima of resultant polynomial < 1,  player must a
 Powerups/inventory:
 -----------------
 
-- (Activated/Consummable) Pre-stop warning system. (active for a few turns, useful for anticipating stops in difficult situations)
-- (Activated/Consummable) Fast-forward Jump-drive (fast-forward by a fixed amount of jumps, each jump is a set of several turns) If you missed a stop along the way, it will result in severe penalties having to reverse back to the missed stop, from the jump end position, which would usually result in a very long delay. Different speed drives has different amount of turns per jump and min/max amount of jumps it supports.
+- (Consummable) Pre-stop warning system. (active for a few turns, useful for anticipating stops in difficult situations)
+- (Consummable) Fast-forward Jump-drive (fast-forward by a fixed amount of jumps, each jump is a set of several turns) If you missed a stop along the way, it will result in severe penalties having to reverse back to the missed stop, from the jump end position, which would usually result in a very long delay. Different speed drives has different amount of turns per jump and min/max amount of jumps it supports.
+- (Consummable/Passive) Show polynomial expression for a few turns.
 - (Passive) Line map (how many more turns to go) before the race is finished.
