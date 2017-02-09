@@ -4,10 +4,12 @@ Train operations:
 - Add constant integer
 - Subtract by a constant integer (may be implicitly clamped to non-negative zero constant in Sanity Check mode)
 - Multiply a constant integer greater than 1
-- Divide by integer which of of nearest common factor greater than 1 (factor will hint to player on nature of polynomial coeffecients sharing common factor) .
+- Divide by integer which of of nearest common factor of existing number greater than 1 (factor will hint to player on nature of polynomial coeffecients sharing common factor) to produce zero remainder.
 - Multiply by x
 - Divide by (x) or another polynomial via factorisation, to produce a zero remainder.  (plain division by x will hint to player that constant component of polynomial is actually zero at the moment). 
 - Derivative
+
+If division cannot be achieved without remainder, an alternative operation must be used for the card...
 
 Sanity check mode: (to simulate actual cargo quantities of non-negative whole units)
 --------------
