@@ -17,5 +17,5 @@ Powerups/inventory:
 -----------------
 
 - (Activated/Consummable) Pre-stop warning system. (active for a few turns, useful for anticipating stops in difficult situations)
-- (Activated/Consummable) Fast-forward Speed-drive (fast-forward by a fixed amount of jumps, each jump is a set of several turns) If you missed a stop along the way, it's considered a "Crash" at that given stop, which will result in severe penalties.
-- (Passive) Line map (how many turns more to go)
+- (Activated/Consummable) Fast-forward Speed-drive (fast-forward by a fixed amount of jumps, each jump is a set of several turns) If you missed a stop along the way, it's considered a "Crash" at that given stop, which will result in severe penalties. Differentt speed drives has different amount of turns per jump and min/max amount of jumps it supports.
+- (Passive) Line map (how many more turns to go)
