@@ -1,6 +1,8 @@
 Train operations:
 -----------------
 
+Cards are drawn each time to represent a train operation.
+
 - Add constant integer
 - Subtract by a constant integer (may be implicitly clamped to non-negative zero constant in Sanity Check mode)
 - Multiply a constant integer greater than 1
@@ -11,10 +13,12 @@ Train operations:
 
 If division cannot be achieved without remainder, an alternative operation must be used for the card to maintain polynomial form.
 
+
+If train operation will result in a constant, (ie. no more variables), swipe right must be done to apply brakes on the train to stop it, else, swipe left to accelerate and move on....
+
 Sanity check mode: (to simulate actual cargo quantities of non-negative whole units)
 --------------
-
-Given variable range of x, if maxima of polynomial < 1,  player must also stop train to catch clamped zero exception. 
+Given variable range of x, if maxima of resultant polynomial < 1,  player must also stop train to catch clamped zero exception. 
 
 Powerups/inventory:
 -----------------
