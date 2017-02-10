@@ -19,7 +19,7 @@ Train movement:
 -----------------
 Interface is simply to swipe left or swipe right, when presented with either a popup card or a card already existing on the basic default pre-arranged deck.
 
-Present  new train card operation that is yet to be executed. If train operation will result in a constant, (ie. no more variables), it's deemed station is inbound, so swipe right must be done to apply brakes on the train to stop it, else, swipe left to hit the accelerator (ie. pump in forward-gas) and move on.... If a constant station is missed, you will be penalized. If you stop too early, you will be delayed before being presented with the next card to swipe again. Once a stop occurs, `x` is automatically added to the expression again before setting off. If you missed a stop, you must reverse back to the stop, with time delay represented by a base time amount required to reverse back to previous stop + your current forward-gas meter reading.
+Present  new train card operation that is yet to be executed. If you know that the train operation will result in a constant, (ie. no more variables), it's deemed station is inbound, so swipe right must be done to apply brakes on the train to stop it, else, swipe left to hit the accelerator (ie. pump in forward-gas) and move on.... If a constant station is missed, you will be penalized. If you stop too early, you will be delayed before being presented with the next card to swipe again. Once a stop occurs, `x` is automatically added to the expression again before setting off. If you missed a stop, you must reverse back to the stop, with time delay represented by a base time amount required to reverse back to previous stop + your current forward-gas meter reading. The objective of the player is to predict the stops by swiping right, but also race forward speedily by swiping left when he knows the variables are still (likely) to exist.
 
 Your forward gas meter reading represents roughly how quick/speedy your train has been moving so far in it's forward direction. Everytime you swipe left, the forward gas meter increases by a fixed large chunk amount, and the train continues travelling leftwards. There is no cap to this meter and it can increase as high as it can. At real time, the forward gas meter amount will subside down at a slow and regular rate. Sweeping through your cards leftwards without consideration for pausing, represents the act of "speeding", and thus may incur greater penalties if you missed a stop and need to reverse back to that stop. If you successfully arrived at a stop by swiping right at a constant, your forward gas meter resets back to zero immediately.
 
@@ -40,7 +40,14 @@ Given variable range of x, if maxima of resultant polynomial < 1,  player must a
 
 Powerups/inventory:
 -----------------
-- (Passive) Line map (how many more turns to go) before the race is finished. (By default, you have this!)
-- (Consummable) Pre-stop warning system. (active for a few turns, useful for anticipating stops in difficult situations)
-- (Consummable) Fast-forward Jump-drive (fast-forward by a fixed amount of jumps, each jump is a set of several turns) If you missed a stop along the way, it will result in severe penalties having to reverse back to the missed stop from hyper-speed, and would have to do so from the jump end position, which would usually result in a very long delay. Different speed drives has different amount of turns per jump and min/max amount of jumps it supports. Use of this is a risk/reward calculation on your part, and can allow you to win races immediately or possibly screw it up.
-- (Consummable/Passive) Show current polynomial expression for a few turns. Again, similar to pre-stop warning system but requires you to read the expression yourself and predict the next result.
+Your inventory is simply a minecraft like horizontal grid on top of your screen where items can be collected.  If the item is non-passive and requires actively triggering it, clicking on the item will provide you with popup cards guiding you triggering the popup action.
+
+- (Passive/Permanent) Line map (how many more turns to go) before the race is finished. (By default, you have this!)
+- (Consummable/Passive effect) Pre-stop warning system. (active for a few turns, useful for anticipating stops in difficult situations)
+- (Consummable) Fast-forward Jump-drive (fast-forward by a fixed amount of jumps, each jump is a set of several turns). Swipe left to increase the number of jumps. Swipe right to confirm it and trigger the jump. If you missed a stop along the way, it will result in severe penalties having to reverse back to the first missed stop from hyper-speed, and would have to do so from the jump end position, which would usually result in a very long delay based off ~1~ (or maybe less) time unit per stop to a minimum of 2 time units. Different speed drives has different amount of turns per jump and min/max amount of jumps it supports. Use of this is a risk/reward calculation on your part, and can allow you to win races immediately or possibly screw it up.
+- (Consummable/Passive effect) Show current polynomial expression for a few turns. Again, similar to pre-stop warning system but requires you to read the expression yourself and predict the next result.
+
+
+Winning:
+---------
+Winning is determined by who finishes the race first. Though other criterias can be experimented with (such as score, etc.) as possible variants.
