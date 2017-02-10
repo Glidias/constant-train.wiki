@@ -5,4 +5,4 @@ Functionality:
 - [ ] ...Divide by polynomial ( else, use quotient divide "\x" by variable....or Derirative (to remove constants) )
 - [ ] Popup guess card feedback (with higher/lower prompts)
 - [ ] Forward-gas meter.
-- [ ] Inventory, activate something, show description.
+- [ ] Inventory powerups... activate something, show description.
