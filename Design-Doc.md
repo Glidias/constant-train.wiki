@@ -27,6 +27,8 @@ When you reach a stop, you must get to guess the constant. if you swipe right su
 
 However, if you missed a stop, you'd need to reverse with 2 time units + wait for forward gas meter to subside back to zero as part of the mandatory wait time and be assumed to be at the stop. After waiting for that mandatory amount of time, you'd be presented a guess card where you need to guess the "value" of the constant at that stop given a random choice of 2 answers. If the answer is wrong, you'd be given a hint of whether the answer is lower or higher and attempt to re-guess continually until the answer is correct. For each wrong answer,  you'll be delayed 1 or 2 time units before being presented the next guess card, depending on whether you chose the closer or further away answer.
 
+After each constant stop, "+x" will always be added  to the existing polynomial constant, to add an unknown to it for a degree-1 polynomial.
+
 If you swipe right when you haven't arrived at a stop yet, you'd end up delaying the train with 1 time unit before being presented with the next card. During this delay period, the forward gas meter will NOT subside.
 
 Experiment with penalties:
@@ -43,10 +45,9 @@ Powerups/inventory:
 Your inventory is simply a minecraft like horizontal grid on top of your screen where items can be collected.  If the item is non-passive and requires actively triggering it, clicking on the item will provide you with popup cards guiding you triggering the popup action.
 
 - (Passive/Permanent) Line map (how many more turns to go) before the race is finished. (By default, you have this!)
-- (Consummable/Passive effect) Pre-stop warning system. (active for a few turns, useful for anticipating stops in difficult situations)
 - (Consummable) Fast-forward Jump-drive (fast-forward by a fixed amount of jumps, each jump is a set of several turns). Swipe left to increase the number of jumps. Swipe right to confirm it and trigger the jump. If you missed a stop along the way, it will result in severe penalties having to reverse back to the first missed stop from hyper-speed, and would have to do so from the jump end position, which would usually result in a very long delay based off ~1~ (or maybe less) time unit per stop to a minimum of 2 time units. Different speed drives has different amount of turns per jump and min/max amount of jumps it supports. Use of this is a risk/reward calculation on your part, and can allow you to win races immediately or possibly screw it up.
-- (Consummable/Passive effect) Show current polynomial expression for a few turns. Again, similar to pre-stop warning system but requires you to read the expression yourself and predict the next result.
-
+- (Consummable/Passive effect) Show current polynomial expression for a few turns. .
+- (Consummable) Peek at the current degree of the polynomial for a single turn.
 
 Winning:
 ---------
