@@ -11,12 +11,4 @@ View:
 
 - [X] The swipe left/swipe right motion for cards.
 
-View design/UX:
-
-- [X] The cards.
-- [ ] Forward-gas meter bar/speedometer.
-- [ ] Inventory powerups bar.
-
-View aesthetic:
-
-- [X] The train background motion (kiv enhancements)
+___________
